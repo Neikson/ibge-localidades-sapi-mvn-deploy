@@ -1,0 +1,28 @@
+{
+  "configs": [
+    "api.xml"
+  ],
+  "secureProperties": [],
+  "supportedJavaVersions": [],
+  "redeploymentEnabled": true,
+  "name": "0b5f2b01-38d9-4f30-afd7-2137fa9b2f10:ibge-localidades-sapi-mvndeploy:1.0.0-SNAPSHOT",
+  "minMuleVersion": "4.12.0",
+  "requiredProduct": "MULE_EE",
+  "classLoaderModelLoaderDescriptor": {
+    "id": "mule",
+    "attributes": {
+      "exportedPackages": [],
+      "exportedResources": [
+        "api.xml",
+        "log4j2.xml"
+      ]
+    }
+  },
+  "bundleDescriptorLoader": {
+    "id": "mule",
+    "attributes": {}
+  },
+  "javaSpecificationVersions": [
+    "17"
+  ]
+}
